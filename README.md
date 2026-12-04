@@ -1,8 +1,8 @@
 # The Router's Alibi
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![build](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/bjc2006429-oss/routers-alibi-2)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-adzinsyariif-the-router-s-alibi-28df300e](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bjc2006429-oss/routers-alibi-2/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bjc2006429-oss/routers-alibi-2/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
 The router's side of the story: it didn't drop you mid-finale — the microwave
 called for a commercial break and outvoted it 2–1.
